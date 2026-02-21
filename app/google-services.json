@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "89048342705",
+    "project_id": "habitusteste-99beb",
+    "storage_bucket": "habitusteste-99beb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:89048342705:android:6f8a12e5cf166401158290",
+        "android_client_info": {
+          "package_name": "com.example.habitus"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "89048342705-kbapl5pfnquluf33oa7c7m1h3n19a34l.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.habitus",
+            "certificate_hash": "48b112ca134e3ee25a7d8d046a1c7b7df7b2ca6a"
+          }
+        },
+        {
+          "client_id": "89048342705-sdse7jetdp03j6pep8on6cqatkkgvu7j.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2PAsInmxCBJD15WO-cz2K6MJ7PjWtSb4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "89048342705-sdse7jetdp03j6pep8on6cqatkkgvu7j.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
